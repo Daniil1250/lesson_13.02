@@ -17,8 +17,6 @@ public static void main(String[] args) {
     testMyTask();        // добавить свою задачу
 }
 
-ВАРИАНТЫ ЗАДАНИЙ (студенты выбирают одно)
-
 ЗАДАНИЕ 1: HashSet vs TreeSet
 Что сделать: Сравнить производительность HashSet и TreeSet
 
